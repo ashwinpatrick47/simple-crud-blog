@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-color: #242424;
+  color: #d1d1d1;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.post {
+  background: #2b2b2b;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.post h2 {
+  margin-bottom: 6px;
+}
+
+.post p {
+  margin-bottom: 12px;
+}
+
+button {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-right: 6px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+.edit-btn,
+.change-btn {
+  background-color: #4facfe;
+  color: #003366;
+}
+
+.delete-btn {
+  background-color: #ff6b6b;
+  color: #3b0000;
+}
+
+.create-form {
+  margin: 40px auto;
+  padding: 20px;
+  background: #2f2f2f;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.input-msg {
+  margin-bottom: 40px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 1rem;
+  margin-bottom: 14px;
+}
+
+textarea {
+  min-height: 180px;
+}
+
+.create-form button {
+  padding: 12px 24px;
+  font-size: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(79, 172, 254, 0.6);
+}
+
+h1 {
+  margin-bottom: 24px;
+}
+
+h2 {
+  margin-bottom: 12px;
+}
